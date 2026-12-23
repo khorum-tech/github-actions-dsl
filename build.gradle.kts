@@ -23,7 +23,7 @@ plugins {
     alias(libs.plugins.maven.publish)
 }
 
-group = "org.khorum.oss.githubactions"
+group = "org.khorum.oss.dsl"
 // -Psnapshot=true publishes VERSION-SNAPSHOT to the Central Portal snapshot repository.
 val isSnapshot = providers.gradleProperty("snapshot").orNull == "true"
 version = file("VERSION").readText().trim() + if (isSnapshot) "-SNAPSHOT" else ""
@@ -64,9 +64,9 @@ dependencies {
 // Where Konstellation puts the generated code. dslBuilderClasspath must hold the DslBuilder
 // interface, and dslMarkerClass is the @DslMarker annotation that scopes the generated builders.
 ksp {
-    arg("projectRootClasspath", "org.khorum.oss.githubactions.dsl")
-    arg("dslBuilderClasspath", "org.khorum.oss.githubactions.dsl")
-    arg("dslMarkerClass", "org.khorum.oss.githubactions.dsl.GithubActionsDsl")
+    arg("projectRootClasspath", "org.khorum.oss.dsl.githubactions")
+    arg("dslBuilderClasspath", "org.khorum.oss.dsl.githubactions")
+    arg("dslMarkerClass", "org.khorum.oss.dsl.githubactions.GithubActionsDsl")
 }
 
 kotlin {
@@ -111,7 +111,7 @@ mavenPublishing {
         )
     )
 
-    coordinates("org.khorum.oss.githubactions", "github-actions-dsl", version.toString())
+    coordinates("org.khorum.oss.dsl", "github-actions-dsl", version.toString())
 
     // Central Portal upload. Needs the mavenCentralUsername / mavenCentralPassword Gradle
     // properties (a Portal user token). `publishToMavenCentral` uploads and leaves the

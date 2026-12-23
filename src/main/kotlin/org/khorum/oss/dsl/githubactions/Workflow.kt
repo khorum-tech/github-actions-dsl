@@ -1,4 +1,4 @@
-package org.khorum.oss.githubactions.dsl
+package org.khorum.oss.dsl.githubactions
 
 import org.khorum.oss.konstellation.metaDsl.annotation.GeneratedDsl
 import org.khorum.oss.konstellation.metaDsl.annotation.RootDsl

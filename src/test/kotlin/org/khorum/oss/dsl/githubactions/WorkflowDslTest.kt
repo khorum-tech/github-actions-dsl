@@ -1,4 +1,4 @@
-package org.khorum.oss.githubactions.dsl
+package org.khorum.oss.dsl.githubactions
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

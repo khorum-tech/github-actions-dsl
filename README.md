@@ -31,8 +31,8 @@ end.
 
 | Path | What it holds |
 |---|---|
-| `src/main/kotlin/org/khorum/oss/githubactions/dsl/DslBuilder.kt` | The `@GithubActionsDsl` marker and the `DslBuilder` interface every generated builder implements |
-| `src/main/kotlin/org/khorum/oss/githubactions/dsl/` | The workflow model (`@GeneratedDsl` classes) |
+| `src/main/kotlin/org/khorum/oss/dsl/githubactions/DslBuilder.kt` | The `@GithubActionsDsl` marker and the `DslBuilder` interface every generated builder implements |
+| `src/main/kotlin/org/khorum/oss/dsl/githubactions/` | The workflow model (`@GeneratedDsl` classes) |
 | `src/test/kotlin/` | Tests that use the generated DSL |
 | `build/generated/ksp/main/kotlin/` | The generated builders (after a build) |
 | `gradle/libs.versions.toml` | Every dependency and plugin version |
@@ -64,7 +64,7 @@ To try an unreleased Konstellation build from Maven Local, add `-PuseMavenLocal=
 
 ## Releasing
 
-The library publishes to Maven Central as `org.khorum.oss.githubactions:github-actions-dsl`. The
+The library publishes to Maven Central as `org.khorum.oss.dsl:github-actions-dsl`. The
 version lives in `VERSION`, and CI bumps it after each release.
 
 1. Run **Create Release** from the Actions tab. It starts **Release** for the version in `VERSION`
